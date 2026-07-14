@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kopi Rimba — Sangrai dari Hutan Riau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#2B1B12; --bg-2:#3A2418; --cream:#F5EDE1; --orange:#C1602A; --moss:#6E7A4B;
+    --serif:'Playfair Display', serif; --sans:'Inter', sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg); color:var(--cream); font-family:var(--sans); line-height:1.6;}
+  a{color:inherit;}
+  .wrap{max-width:1100px; margin:0 auto; padding:0 32px;}
+  header{position:sticky; top:0; z-index:10; backdrop-filter:blur(6px); background:rgba(43,27,18,0.85); border-bottom:1px solid rgba(245,237,225,0.1);}
+  nav{display:flex; justify-content:space-between; align-items:center; padding:20px 32px;}
+  .logo{font-family:var(--serif); font-weight:900; font-size:22px; letter-spacing:0.5px;}
+  .logo span{color:var(--orange);}
+  nav ul{list-style:none; display:flex; gap:32px; font-size:14px;}
+  .hero{padding:120px 32px 100px; text-align:left; position:relative; overflow:hidden;}
+  .hero::before{content:""; position:absolute; right:-10%; top:-20%; width:600px; height:600px; border-radius:50%; background:radial-gradient(circle, var(--orange) 0%, transparent 70%); opacity:0.15;}
+  .eyebrow{font-size:13px; letter-spacing:3px; text-transform:uppercase; color:var(--orange); margin-bottom:20px;}
+  h1{font-family:var(--serif); font-weight:900; font-size:clamp(40px,7vw,84px); line-height:1.02; max-width:850px;}
+  h1 em{font-style:italic; color:var(--orange);}
+  .hero p{max-width:520px; margin-top:28px; font-size:18px; color:rgba(245,237,225,0.75);}
+  .cta-row{margin-top:40px; display:flex; gap:16px; align-items:center;}
+  .btn{display:inline-block; padding:15px 30px; background:var(--orange); color:var(--bg); font-weight:600; border-radius:2px; text-decoration:none; font-size:15px; transition:transform .2s;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-outline{border:1px solid rgba(245,237,225,0.3); padding:15px 30px; border-radius:2px; text-decoration:none; font-size:15px;}
+  section{padding:90px 32px;}
+  .origins{background:var(--bg-2); border-top:1px solid rgba(245,237,225,0.08); border-bottom:1px solid rgba(245,237,225,0.08);}
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:40px; max-width:1100px; margin:50px auto 0;}
+  .origin-card{border-left:2px solid var(--orange); padding-left:20px;}
+  .origin-card h3{font-family:var(--serif); font-size:26px; margin-bottom:10px;}
+  .origin-card p{font-size:14px; color:rgba(245,237,225,0.65);}
+  .sectitle{font-family:var(--serif); font-size:clamp(28px,4vw,44px); font-weight:700; max-width:600px;}
+  .process{max-width:1100px; margin:0 auto;}
+  .steps{display:flex; flex-direction:column; margin-top:50px;}
+  .step{display:flex; gap:30px; padding:26px 0; border-bottom:1px solid rgba(245,237,225,0.1); align-items:baseline;}
+  .step .num{font-family:var(--serif); font-size:14px; color:var(--orange); width:60px;}
+  .step h4{font-family:var(--serif); font-size:22px; width:200px;}
+  .step p{color:rgba(245,237,225,0.65); font-size:15px; flex:1;}
+  .quote{background:var(--bg-2); text-align:center; padding:100px 32px;}
+  .quote blockquote{font-family:var(--serif); font-style:italic; font-size:clamp(24px,3.5vw,36px); max-width:750px; margin:0 auto; line-height:1.4;}
+  .quote cite{display:block; margin-top:24px; font-style:normal; font-size:14px; color:var(--orange);}
+  .final{text-align:center; padding:120px 32px;}
+  .final h2{font-family:var(--serif); font-size:clamp(32px,5vw,56px); margin-bottom:30px;}
+  footer{padding:40px 32px; border-top:1px solid rgba(245,237,225,0.1); font-size:13px; color:rgba(245,237,225,0.5); display:flex; justify-content:space-between;}
+  @media(max-width:768px){.grid3{grid-template-columns:1fr;} nav ul{display:none;} .step{flex-direction:column; gap:6px;}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><div class="logo">Kopi<span>Rimba</span></div>
+<ul><li>Asal Biji</li><li>Proses Sangrai</li><li>Toko</li><li>Kontak</li></ul>
+<a href="#" class="btn-outline" style="padding:10px 22px;">Pesan</a>
+</nav></header>
+
+<section class="hero wrap">
+  <div class="eyebrow">Disangrai Mikro di Pekanbaru</div>
+  <h1>Biji kopi dari kaki bukit,<br><em>disangrai</em> dengan sabar.</h1>
+  <p>Kami membeli langsung dari petani di dataran tinggi Kerinci dan Gayo, menyangrai dalam batch kecil setiap minggu agar rasa aslinya tidak hilang.</p>
+  <div class="cta-row">
+    <a href="#" class="btn">Lihat Koleksi Biji</a>
+    <a href="#" class="btn-outline">Jadwal Sangrai Minggu Ini →</a>
+  </div>
+</section>
+
+<section class="origins">
+  <div class="wrap">
+    <div class="eyebrow">Asal Biji</div>
+    <h2 class="sectitle">Tiga dataran tinggi, tiga karakter rasa.</h2>
+    <div class="grid3">
+      <div class="origin-card"><h3>Kerinci</h3><p>1500 mdpl — body tebal, nada cokelat gelap dan sedikit rempah.</p></div>
+      <div class="origin-card"><h3>Gayo</h3><p>1200 mdpl — keasaman lembut, aroma bunga dan rempah kayu manis.</p></div>
+      <div class="origin-card"><h3>Toraja</h3><p>1400 mdpl — earthy, body berat, finish seperti kayu cendana.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <div class="eyebrow">Cara Kami Bekerja</div>
+    <h2 class="sectitle">Dari kebun ke cangkir, empat tahap yang kami jaga betul.</h2>
+    <div class="steps">
+      <div class="step"><span class="num">01</span><h4>Panen selektif</h4><p>Hanya ceri kopi merah matang yang dipetik langsung dari petani mitra.</p></div>
+      <div class="step"><span class="num">02</span><h4>Sangrai batch kecil</h4><p>Maksimal 5kg per sangrai, dipantau manual untuk profil rasa konsisten.</p></div>
+      <div class="step"><span class="num">03</span><h4>Uji cupping</h4><p>Setiap batch dicicipi tim sebelum dikemas dan dikirim ke pelanggan.</p></div>
+      <div class="step"><span class="num">04</span><h4>Kirim segar</h4><p>Dikemas maksimal 48 jam setelah sangrai agar aroma tetap terjaga.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <blockquote>"Yang membedakan kopi enak dan kopi biasa bukan mesinnya, tapi kesabaran menunggu waktu sangrai yang tepat."<cite>— Kepala Sangrai, Kopi Rimba</cite></blockquote>
+</section>
+
+<section class="final wrap">
+  <h2>Cangkir pertama Anda<br>menunggu untuk disangrai.</h2>
+  <a href="#" class="btn">Mulai Belanja</a>
+</section>
+
+<footer class="wrap">
+  <span>© 2026 Kopi Rimba, Pekanbaru</span>
+  <span>Instagram · WhatsApp · Peta Toko</span>
+</footer>
+</body>
+</html>
